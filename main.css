@@ -1,0 +1,132 @@
+@font-face {
+    font-family: fa;
+    src: url(./CursedTimerUlil-Aznm.ttf);
+}
+
+
+body {
+    margin: 0;
+    font-family: Raleway;
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 35.89px;
+    letter-spacing: 0%;
+    text-align: center;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    width: 575px;
+    border-radius: 20px;
+    background-color: #1B244A;
+    color: #EEEEEE;
+    padding: 1em;
+}
+
+.home-score-container {
+    padding: 1em;
+}
+
+#home-score {
+    background-color: #080001;
+    width: 155;
+    height: 120;
+    top: 125px;
+    left: 82px;
+    border-radius: 5px;
+    color: #F94F6D;
+    font-family: fa, sans-serif;
+    font-weight: 400;
+    font-size: 90px;
+    line-height: 126.67px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.guest-score-container {
+    padding: 1em;
+}
+
+#guest-score {
+    background-color: #080001;
+    width: 155;
+    height: 120;
+    top: 125px;
+    left: 82px;
+    border-radius: 5px;
+    color: #F94F6D;
+    font-family: fa, sans-serif;
+    font-weight: 400;
+    font-size: 90px;
+    line-height: 126.67px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+p {
+
+    color: #9AABD8;
+    border: 2px solid #9AABD8 width: 45;
+    width: 30px;
+    height: 25.766870498657227;
+    top: 280px;
+    left: 89px;
+    font-family: fa;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27.81px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin: .5em auto;
+}
+
+.btn-box {
+    display: flex;
+    gap: .3em;
+}
+
+.btn-box p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45;
+    height: 45;
+    top: 271px;
+    left: 82px;
+    border-radius: 5px;
+    border-width: 2px;
+    border: 2px solid #9AABD8;
+    font-family: fa;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27.81px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.btn-box p:hover {
+    cursor: pointer;
+}
+
+button {
+    align-self: center;
+    padding: 1em;
+    font-family: inherit;
+    background-color: #F94F6D;
+    color: white;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.highlight {
+    background-color: lightslategray;
+}

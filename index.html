@@ -1,0 +1,49 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="main.css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Raleway:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+        rel="stylesheet" />
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="home-score-container">
+            <h3>HOME</h3>
+            <p id="home-score">
+                0
+            </p>
+
+            <div class="btn-box">
+
+                <p onclick="homeAddOne()">+1</p>
+                <p onclick="homeAddTwo()">+2</p>
+                <p onclick="homeAddThree()">+3</p>
+            </div>
+
+
+        </div>
+        <button>New Game</button>
+        <div class="guest-score-container">
+            <h3>GUEST</h3>
+            <p id="guest-score">0</p>
+
+            <div class="btn-box">
+
+                <p onclick="guestAddOne()">+1</p>
+                <p onclick="guestAddTwo()">+2</p>
+                <p onclick="guestAddThree()">+3</p>
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
